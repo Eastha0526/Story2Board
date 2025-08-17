@@ -56,8 +56,8 @@ def run_mutual_story(
     device=0,
 ):
     # Load SDXL model from single file
-    # model_path = "/data4/ComfyUI/models/checkpoints/Illustrious-XL-v3.0.safetensors"
-    model_path = "/data4/ComfyUI/models/checkpoints/v35-0727-vpred_00001_.safetensors"
+    # model_path = "."
+    model_path = "."
     
     # Create custom Story2Board pipeline for SDXL from single file
     pipe = Story2BoardPipelineXL.from_single_file(
